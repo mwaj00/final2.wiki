@@ -4,7 +4,6 @@
 ### Správce aplikace
 * Registrace a přihlášení
 * Vytvoření, smazání a editace předmětu (kurzu)
-* Nastavení skills které předmět přinese
 * Popis
 * Počet vypsaných kurzů a volná místa
 ### Uživatelé
