@@ -7,9 +7,8 @@
 * Popis
 * Počet vypsaných kurzů a volná místa
 ### Uživatelé
-* Filtrování kurzů dle popularity, oboru a Uni
-* Hodnocení kurzu a přidávání endorsementu
-* Hlášení se jako alumni
+* Hledání kurzu
+* Hodnocení kurzu 
 * Přidávání se do wish listu
 * Přihlašování se na kurzy
 
